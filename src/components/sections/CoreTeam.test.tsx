@@ -60,7 +60,7 @@ it("renders leadership outside an aligned weighted project grid", () => {
   );
   expect(within(leads).getByRole("link", { name: "Qian Zhang" })).toHaveAttribute(
     "href",
-    "https://www.linkedin.com/in/qian-zhang-harvard/",
+    "https://qianzhang.xyz/",
   );
   const studentLead = within(leads).getByText("Student Lead");
   const facultyLead = within(leads).getByText("Faculty Lead");

@@ -5,7 +5,7 @@ const teamLeads = [
   {
     role: "Student Lead",
     name: "Qian Zhang",
-    url: "https://www.linkedin.com/in/qian-zhang-harvard/",
+    url: "https://qianzhang.xyz/",
   },
   { role: "Faculty Lead", name: "Le Xie", url: "https://seas.harvard.edu/person/le-xie" },
 ];
@@ -14,7 +14,7 @@ const teamSections = [
   {
     title: "PowerMCP",
     members: [
-      { name: "Qian Zhang", url: "https://www.linkedin.com/in/qian-zhang-75323111b/" },
+      { name: "Qian Zhang", url: "https://qianzhang.xyz/" },
       { name: "Steven Black", url: "https://www.linkedin.com/in/steven-black-09322b31/" },
       { name: "Paulo Radatz", url: "https://www.linkedin.com/in/pauloradatz/" },
       { name: "Andrea Pomarico", url: "https://www.linkedin.com/in/andrea-pomarico-2695a2218/" },
@@ -41,30 +41,32 @@ const teamSections = [
       { name: "Lin Dong", url: "https://www.linkedin.com/in/lin-dong-464a08222/" },
       { name: "Costas Mylonas", url: "https://www.linkedin.com/in/costas-mylonas-a0ab761b6/" },
       { name: "Magda Foti", url: "https://www.linkedin.com/in/magda-foti/" },
-      { name: "Qian Zhang", url: "https://www.linkedin.com/in/qian-zhang-harvard/" },
+      { name: "Qian Zhang", url: "https://qianzhang.xyz/" },
     ],
   },
   {
     title: "PowerSkills",
     members: [
-      { name: "Qian Zhang", url: "https://www.linkedin.com/in/qian-zhang-harvard/" },
+      { name: "Qian Zhang", url: "https://qianzhang.xyz/" },
       { name: "Matheus Duarte", url: "https://www.linkedin.com/in/matheusduarte/" },
       { name: "Muhy Eddin Za'ter", url: "https://scholar.google.com/citations?user=_IFFYFAAAAAJ&hl=en" },
       { name: "Steffen Kortmann", url: "https://www.linkedin.com/in/steffen-kortmann-46989a1b3/" },
+      { name: "Burhan Abdullah", url: "https://www.linkedin.com/in/burhanabdullah/" },
     ],
   },
   {
     title: "PowerWF",
     members: [
-      { name: "Qian Zhang", url: "https://www.linkedin.com/in/qian-zhang-harvard/" },
+      { name: "Qian Zhang", url: "https://qianzhang.xyz/" },
       { name: "Lin Dong", url: "https://www.linkedin.com/in/lin-dong-464a08222/" },
       { name: "Xueyuan Cui", url: "https://www.linkedin.com/in/xueyuan-cui-5ba698268/" },
+      { name: "Corrado Maria Caminiti", url: "https://www.linkedin.com/in/corrado-maria-caminiti-b495a21bb/" },
     ],
   },
   {
     title: "PowerAgent Platform",
     members: [
-      { name: "Qian Zhang", url: "https://www.linkedin.com/in/qian-zhang-harvard/" },
+      { name: "Qian Zhang", url: "https://qianzhang.xyz/" },
       { name: "Karina Chung", url: "https://www.linkedin.com/in/karina-chung/" },
       { name: "Skyler Liu", url: "https://www.linkedin.com/in/skylerliu/" },
       { name: "Xiaoyang Wang", url: "https://www.linkedin.com/in/xiaoyang-wang-a04658339/" },
