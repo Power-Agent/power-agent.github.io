@@ -5,6 +5,7 @@ import harvard from "@/assets/images/logos/harvard.png";
 import tamu from "@/assets/images/logos/tamu.png";
 import mit from "@/assets/images/logos/mit.png";
 import princeton from "@/assets/images/logos/princeton.png";
+import stanford from "@/assets/images/logos/stanford.png";
 import eth from "@/assets/images/logos/eth.png";
 import upenn from "@/assets/images/logos/upenn.png";
 import uw from "@/assets/images/logos/uw.png";
@@ -38,6 +39,7 @@ const academic: Org[] = [
   { name: "Harvard University", url: "https://www.harvard.edu", logo: harvard },
   { name: "MIT", url: "https://www.mit.edu", logo: mit },
   { name: "Princeton University", url: "https://www.princeton.edu", logo: princeton },
+  { name: "Stanford University", url: "https://www.stanford.edu/", logo: stanford },
   { name: "University of Pennsylvania", url: "https://www.upenn.edu", logo: upenn },
   { name: "ETH Zürich", url: "https://ethz.ch", logo: eth },
   { name: "Texas A&M University", url: "https://www.tamu.edu", logo: tamu },

@@ -30,6 +30,7 @@ const teamSections = [
       { name: "Brian Horakh", url: "https://www.linkedin.com/in/brianhorakh/" },
       { name: "Aswin Krishna Poyil", url: "https://www.linkedin.com/in/aswinkrishnapoyil/" },
       { name: "Burhan Abdullah", url: "https://www.linkedin.com/in/burhanabdullah/" },
+      { name: "Jane Yang", url: "https://www.linkedin.com/in/zhengjie-yang/" },
     ],
   },
   {
